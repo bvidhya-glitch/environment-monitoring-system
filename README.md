@@ -1,9 +1,21 @@
 # sensor-acquisition-system
 
-This is an initial simulation of a sensor system that returns values and has 4 commands.
-1. START: enable the sensor
-2. STOP: disable the sensor
-3. READ: return the simulated reading
-4. STATUS: report the device's current state
+Embedded Monitoring System
 
-This project is a draft of how the system will initially work with each command called individually. Further improvements will include hardware communication and periodic sampling.
+The device measures the environmental conditions in a remote area and transmits the readings to a web dashboard wirelessly. The dashboard will identify abnormal conditions and show appropriate alerts and connectivity failures. 
+
+Version 1.0
+Indoor placement with USB power, existing WiFi and a laptop
+Sensors present: Position, Temperature and Humidity, Motion
+
+
+Temperature and Humidity Sensor (DHT11)
+The system currently reads the temprature and humidity values every 3 seconds. 
+DHT sensor modules can only return values every 1 second and frequent reads can heat up the module.
+Pinout Connections
+DHT11           ESP32
+S(Data) -->  GPIO 4 (D4)
+VCC     -->  3V3
+GND     --> GND
+
+The module requires a pull out resistor between VCC and S (4.7k-10k ohms)

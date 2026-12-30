@@ -1,15 +1,24 @@
 #Environment variables
 .env
+CMakeLists.txt
 
 #Dependencies
 node_modules/
 
 #Outputs
 outputs/
+build_pc_backup/
 build/
+managed_components/
 
 #Build files
 *.exe
 *.ilk
 *.obj
 *.pdb
+
+#ESP Config files
+*.clangd
+sdkconfig
+
+
